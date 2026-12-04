@@ -1,0 +1,7 @@
+# Consecutive accepted-ThAr triplet test
+
+For each observing-date directory, order the accepted 120-second comparison exposures and test each triplet, using the first and third as endpoints and the second as the target. "Consecutive" refers to the selected exposure sequence; excluded frames may occur between them in the raw archive. All three are part of the same nightly extraction and share the first-exposure reference. Matched lines are differenced line by line. The endpoint is unavailable prospectively until observed, neighboring triplets can share frames, and residuals tend to zero near endpoints by construction.
+
+For 273 triplets from 143 directories the date-weighted zero-centered RMS is 40.7, 55.6 and 28.5 m/s for theoretical pressure correction, direct time interpolation, and the combined pressure-plus-interpolated-residual method, respectively. The 2–5 h subset contains 38 triplets from 29 dates. The <=2 h subset contains 92 triplets from only six dates, 74 from one date. These selected, retrospective lamp tests do not establish an optimal calibration cadence or stellar accuracy.
+
+Run `OPENBLAS_NUM_THREADS=1 python3 analyze.py` from any directory in a complete checkout of this repository. It reads the existing neighboring `../GAOES_thar_bracket_validation/inputs/` derived ThAr inputs, and writes `triplets.csv`, `summary.csv` and `excluded.csv`. NumPy and pandas are required. The committed triplet and summary tables provide the original output. No stellar spectra or stellar line measurements are used or included.

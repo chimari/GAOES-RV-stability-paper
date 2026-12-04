@@ -8,6 +8,8 @@ This repository provides ThAr calibration measurements, weather-pressure data an
 - `software/` — Python pressure-correction utility and tests for extracted spectra, with method and wavelength-system restrictions.
 - `reproduction/` — figure-specific scripts and derived ThAr/pressure tables; each directory contains its own instructions. `2d_tracking.zip` contains the tracking logs and results. The archives `pressure_variability.zip` and `pressure_and_thar_plots.zip` contain their respective scripts and inputs.
 - `figures/` — the calibration and pressure figures from the manuscript. The stellar telluric figure is intentionally omitted.
+- `reproduction/GAOES_roi_proxy_sensitivity/` — 439-date sensitivity of the six-ROI pressure proxy, including archived ThAr/flat calibration inputs and diagnostic figure.
+- `reproduction/GAOES_consecutive_thar/` — retrospective consecutive accepted-ThAr triplet comparison using the existing bracket-validation inputs.
 
 ## Scope and privacy
 
