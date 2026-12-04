@@ -1,0 +1,1 @@
+Run `python3 all_pairs.py` (numpy, pandas, matplotlib). This is the 604-pair version used in the final figure. Both estimates use the same ThAr images and pressure measurements and are not independent validations.

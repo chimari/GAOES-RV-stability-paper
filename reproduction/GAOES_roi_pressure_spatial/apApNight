@@ -1,0 +1,450 @@
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 1 93.02765 2051.
+	image	ApNight
+	aperture	1
+	beam	1
+	center	93.02765 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		761.
+		4061.
+		19.72235
+		94.78717
+		-2.334421
+		-0.08921234
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 2 243.9888 2051.
+	image	ApNight
+	aperture	2
+	beam	2
+	center	243.9888 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.88008
+		116.9783
+		-3.324994
+		-0.08262735
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 3 392.0107 2051.
+	image	ApNight
+	aperture	3
+	beam	3
+	center	392.0107 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.830113
+		115.7803
+		-3.184551
+		-0.0598534
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 4 537.138 2051.
+	image	ApNight
+	aperture	4
+	beam	4
+	center	537.138 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.779099
+		114.6329
+		-3.076033
+		-0.06152966
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 5 679.4528 2051.
+	image	ApNight
+	aperture	5
+	beam	5
+	center	679.4528 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.727385
+		113.4978
+		-2.944916
+		-0.07339434
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 6 819.0559 2051.
+	image	ApNight
+	aperture	6
+	beam	6
+	center	819.0559 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.688106
+		112.3763
+		-2.849344
+		-0.06612856
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 7 955.9939 2051.
+	image	ApNight
+	aperture	7
+	beam	7
+	center	955.9939 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.634999
+		111.2825
+		-2.73678
+		-0.06979566
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 8 1090.365 2051.
+	image	ApNight
+	aperture	8
+	beam	8
+	center	1090.365 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.583048
+		110.2035
+		-2.65707
+		-0.03581152
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 9 1222.258 2051.
+	image	ApNight
+	aperture	9
+	beam	9
+	center	1222.258 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.54221
+		109.1565
+		-2.52976
+		-0.0266747
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 10 1351.72 2051.
+	image	ApNight
+	aperture	10
+	beam	10
+	center	1351.72 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.486765
+		108.1255
+		-2.420879
+		-0.03212968
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 11 1478.843 2051.
+	image	ApNight
+	aperture	11
+	beam	11
+	center	1478.843 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.439859
+		107.1045
+		-2.306641
+		-0.03078358
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 12 1603.681 2051.
+	image	ApNight
+	aperture	12
+	beam	12
+	center	1603.681 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.394603
+		106.103
+		-2.192012
+		-0.04204646
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 13 1726.254 2051.
+	image	ApNight
+	aperture	13
+	beam	13
+	center	1726.254 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.296689
+		105.1286
+		-2.06595
+		-0.03777601
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 14 1846.718 2051.
+	image	ApNight
+	aperture	14
+	beam	14
+	center	1846.718 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		4071.
+		-1.250607
+		104.1636
+		-1.94025
+		-0.03274845
+
+# Wed 11:00:39 02-Dec-2026
+begin	aperture ApNight 15 1965.05 2051.
+	image	ApNight
+	aperture	15
+	beam	15
+	center	1965.05 2051.
+	low	0. -2050.
+	high	1. 2051.
+	background
+		xmin -10.
+		xmax 10.
+		function chebyshev
+		order 1
+		sample -10:-6,6:10
+		naverage -3
+		niterate 0
+		low_reject 3.
+		high_reject 3.
+		grow 0.
+	axis	1
+	curve	8
+		2.
+		4.
+		21.
+		3516.
+		-15.13716
+		89.71262
+		-1.351672
+		-0.04750711
+

@@ -1,0 +1,455 @@
+{
+  "1d_pipeline_sha256": "1d6ef2bacb0cf8bb823ff69142ba771bc4324e4f7331e874ea6880a02690a593",
+  "1d_pipeline_sha256_expected_for_analysis": "1d6ef2bacb0cf8bb823ff69142ba771bc4324e4f7331e874ea6880a02690a593",
+  "1d_pipeline_matches": true,
+  "measure_paths": [
+    "/home/taji/work/GAOES-stability/gaoes_stability/src/measure.py"
+  ],
+  "source_roots": [
+    "/home/taji/work/GAOES-stability/GAOES_1d_mean_environment",
+    "/home/taji/work/GAOES-stability/gaoes_stability/src",
+    "/home/taji/IRAF/hds_iraf"
+  ],
+  "files": [
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/README_JA.md",
+      "sha256": "42a9777b7683f94dd945495faa6aef5fa940c5d4c267136eacac035e1a8282f6"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/aggregate.py",
+      "sha256": "28a62e33a47d87d1926e04edc343aa18371d4e3c0c136f339b78ff1990c20645"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/aperture_check.py",
+      "sha256": "9a12e7940894adf84872ef0b2fa0f4067b3bb118c0019ba205fff92254ccfa55"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/aperture_grid.py",
+      "sha256": "6d4a3f8ba34e66bba096ad6e1aec19bd94fbee4b7d4e4e0d4573a95baf6cb7a8"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/collect_summary.py",
+      "sha256": "d936a2630996408618f8a3f7ee387e1dd5161606dcef7b459da909b3b219cc46"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/focus_catalog.csv",
+      "sha256": "8db4586c526850993574052bcdf4b1271caa42661c3cf53cc1c18258d9a86625"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/focus_lines.py",
+      "sha256": "3998335ae2ab845550102947d2c1a0705d44cca04e2fdf17bce5a08229405986"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/frames_2d_qc.csv",
+      "sha256": "1ebfe45f4b547e19588fe04908d93ebcd6acb6f7cfa4432cecf1e58a089e538d"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/inventory.py",
+      "sha256": "dcf158dcec5ef21e8bdd1cbb2f62db3d831aa9178f1680bc25047316dc806e8f"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/night_lines.py",
+      "sha256": "9c4c9e51cdb2c8ad79eb13d18e03c66125cb48df1d975d81b70b4d48cee68733"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/night_summary.py",
+      "sha256": "66da4de255e2b4619a54f831437ef7b65f5764bc4847cb7e0d338e2d81856b2e"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/plot_focus.py",
+      "sha256": "7995d52bb254d070b170966f85dcd08d116322aed76d0c09418e43c056f5fe69"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/qc_manifest.py",
+      "sha256": "00714c61c3bc6e52e321b6fe9e50e431b88c76efe936d12cc31f8af2cc6bdfdc"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/run.py",
+      "sha256": "f0d0200588e67530a39c4bad6db0082bb3f5ea65ec6db0cf7059c62493e8e9a5"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/theory.py",
+      "sha256": "721d497af26c03b2f4448068790e76dd2606c9f290f3dd6919b6b4fd66499373"
+    },
+    {
+      "archive_path": "work/GAOES_1d_mean_environment/worker.py",
+      "sha256": "74ed3e43bdac692457459342fbde6932e422f389ed23feba96816819cffdd485"
+    },
+    {
+      "archive_path": "work/gaoes_stability/src/CENTROID_plot_ROI.py",
+      "sha256": "f70b8541271812f1275ace17d3ff423b79d1573753cabe83889addf34d49c615"
+    },
+    {
+      "archive_path": "work/gaoes_stability/src/CENTROID_plot_all.py",
+      "sha256": "b94994b232ea262a7711749e801a7b0d91bb60a27a14f334ca7219b8ab43fbd4"
+    },
+    {
+      "archive_path": "work/gaoes_stability/src/fit_original.py",
+      "sha256": "09d7c0806e3497e9e2c186aa0033677a11e3e2a2c99f41f4b814e541271f870e"
+    },
+    {
+      "archive_path": "work/gaoes_stability/src/measure.py",
+      "sha256": "792a9858906ece772d041cf99ffbe0285d118f8e5a8087dc70de9c9294eee5fc"
+    },
+    {
+      "archive_path": "work/gaoes_stability/src/summarize.py",
+      "sha256": "e32b1207f061b73072cf0c7427bd7d450e0df101d0d12e2809874413929e6f2a"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/adjblaze.cl",
+      "sha256": "766158d3182a0a98e2808df7fed9c41f891e33acf490ccc4826c4b331a58c891"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/aplist.cl",
+      "sha256": "551ceca980d1b9c3988d25ffccd6bda9cfd678f184f6ad2bf7d2f74d5ad7eb10"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes.cl",
+      "sha256": "be3af16fab5307ca64a1408620233492fb97872db663fa4d47cb015fe1cf9781"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_comp.cl",
+      "sha256": "210c464540fb8ca3a47a77ae5cfc307381a08729ccf4a4ae6d8717b9e98d05dd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_ecfw.cl",
+      "sha256": "2b52a552f9d20de6a8b9dbab37bb5d1514f8144afee10b2a68a6feb1c6d0442e"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_flat.cl",
+      "sha256": "14e70158e2b959326179177a766fe3e0772a830a86ab85ba0329a664ff7e4e9f"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_linear.cl",
+      "sha256": "9b2a7c2a6c21f9a364e0a475ba47a5713cebbd3cbe60551bb438e65bf367dc6e"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_linstab.cl",
+      "sha256": "a9156303481b038c473419fd69311a5262484ef4190eadcfe953ceea2e88184c"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_linstat.cl",
+      "sha256": "b65e15cc44e4d80953f2013149c5c869df6896b058a3e1ee3b27d28860ae411b"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_mk1d.cl",
+      "sha256": "dca5d0631c7bcd1ea5cf0b45356922a85563602bd81924daf748fcb998ca9013"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_mkblaze.cl",
+      "sha256": "8709703472cb9c3fbd65780106275c4c96713f8e9c7ed6298c3a78261b308ce1"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_mkmask.cl",
+      "sha256": "9254bfa03c7ff927ce88d5586ed8dfb3d155f2fab9de65462cb21ab9a806fed8"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoes_overscan.cl",
+      "sha256": "257071f91d30c1eddd15fac0ed666ac5d4f84269f924aca20ae36705ac56554e"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/gaoesbadfix.cl",
+      "sha256": "84dbbccff1bfeec44b26dbb1f846fa7e1f822fd4d467aeb7ef4a341f3e7ddc57"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/getcount.cl",
+      "sha256": "c8dcdf5f89db2577c55853044b02c0af842d4701861db3d2e60b33176db38d6d"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/grql.cl",
+      "sha256": "e35498bf90997a6eba5254a273a2ebe1a5e5db4daa59986d73880e8a4b4c2a95"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hds.cl",
+      "sha256": "75a808d20fc61ade3870aaf02bab21ec9f33cdf7d8e9142d7b72703fa8b20aed"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsbadfix.cl",
+      "sha256": "254fbb153c21fe46b75352840364da4fb3c364197489fd1c6d49184ddeca1f6e"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsbadfix2.cl",
+      "sha256": "b01804a631b40899114ea67b80bcb2dc5e45f9f3a64191a5ba7eace2bfae17dd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsderotate.cl",
+      "sha256": "f39e52b44de930f6aac8147fbaf8cb026a65ac344d6c8fcea78eb4ab4b9228f2"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsis_ecf.cl",
+      "sha256": "812d0d95cfcc1596b4f8aa667bec5632cc1e569d2bfa4fb682eb77510abeced6"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdslinear.cl",
+      "sha256": "9389dad0dc3823e27b39b89d2c723d94ebbd338a647d75c1888bbf070ca7758b"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsls.cl",
+      "sha256": "3f3e403e5ff607989da302011dc5a5cf9e78fd3376646a7a307ae0678e9f9ec7"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsls_apex.cl",
+      "sha256": "7501984d1d5762a5a9e6f65c9b4bef8f28c13950391f3e8a992e8e0a15392d75"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsls_apid.cl",
+      "sha256": "d9eddd2057411eb556d72f658725256665028fbf75ff175974a53e080877791a"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsls_apwv.cl",
+      "sha256": "20839e275d66478ff14bb2580a3941f27f928c3295daf39bec9a4b4862301c72"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsls_mkbl.cl",
+      "sha256": "51bb8bfa88e4d41d3ba12275b42b069d17e56089ff01a7c5d7b63a84fc9bf0d5"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdslsderotate.cl",
+      "sha256": "1ba09810526f19f3118a2206eeba5a551f1f3c60e3827980f93cd7bf089b057f"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdslsmkbias.cl",
+      "sha256": "d31420302573412679c7392b57d856185d3c735f8ce3bd4c688fa9fe36376ab8"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdslsred.cl",
+      "sha256": "653248d18b16ce46d860b2e6c0f780c116b87c4c9bd6fce66039574440ced992"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdslstrans.cl",
+      "sha256": "7f1d84b1f80da410dd16d3e7e4ddf959f077111d106492131f6065365e137e6c"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdslswave.cl",
+      "sha256": "a86f58dce9a811ef0ba09f14670efcfeb3eb86bbcfb771bcefabbec34d8714ad"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsmk1d.cl",
+      "sha256": "910499133c28bf314fcd3bfeea66e0da3350d512414aa57b99419a6dd40b9ca5"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsmkcombine.cl",
+      "sha256": "a05555dffee0b708440975ac15eee8abd619fdb11d0cf6948a744ed7a5d22a27"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql1.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql2.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql3.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql4.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql5.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql6.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql7.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql8.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsql9.cl",
+      "sha256": "21d97abc6e7f28ed742f44b64e337b21b6db3e604b43d6fc39fa3cdd5b3c6c43"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsqlb.cl",
+      "sha256": "b768c7e50a0c094ec074baeedeee40dd500655ab0ca808a8a7cc1cab3a562112"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsqld.cl",
+      "sha256": "b05b23c0136feeafec6d8267592484494e508034219a54eb9fb404f416fae775"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsqlr.cl",
+      "sha256": "b768c7e50a0c094ec074baeedeee40dd500655ab0ca808a8a7cc1cab3a562112"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdsred.cl",
+      "sha256": "2273df223f061839b1af6946bab195b4c93c603c38819a7d8283845ae019f4ce"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdssubx.cl",
+      "sha256": "a8cfa3fbb98bde80b60fa8cf32871f4da1fd6b55e91a0c78dcbdff81706c4719"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/hdswave.cl",
+      "sha256": "622afb837f10479a0258c8cff6aa867455f68f95aec183fc6679dcbc2a620ca6"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/linstability.cl",
+      "sha256": "b65e15cc44e4d80953f2013149c5c869df6896b058a3e1ee3b27d28860ae411b"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/linstat.cl",
+      "sha256": "89b0565c6be2dc41ec1ed8a41cb71f38996fa1744f363d2514010365abe93a3c"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/mkbadmask.cl",
+      "sha256": "644e54dd911199d882480699b1e5a4cf87315a47e63a79852146d035fd37385a"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/mkblaze.cl",
+      "sha256": "0958b91e4ecd4508683ffec52a1430ef0b561d21ce94f21239db3f84effa89b0"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/myoverscan.cl",
+      "sha256": "a3702f7cdc91adcb85f75e4b0cebcd0dec4c06a250ed2aab1d7db05a56c8c305"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/overscan.cl",
+      "sha256": "2a79f0a7a0e8588700ea663ec5651f6da6af2654855b2c57c758c891ec6bc73b"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/overscan2.cl",
+      "sha256": "7be9281863be73e4d187e8011c3c963e94353cdf83a0b6cbcede4ec00e25bacd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/overscan_backup.cl",
+      "sha256": "7be9281863be73e4d187e8011c3c963e94353cdf83a0b6cbcede4ec00e25bacd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/rvgaoes.cl",
+      "sha256": "d8c27ffeed2d97e30ffd92c53a73f9f3deb42a376af3340e2de03fc8fe8d86b1"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/rvhds.cl",
+      "sha256": "4ccd5005b826c854e14b9a102acdf7164303a58f93d8036102b3563889276127"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/rvhdsmk1d.cl",
+      "sha256": "5e1e4c35c161722d8f09bec6a511b1d883341ec362886b28acc0b7982c942c86"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/rvscomb.cl",
+      "sha256": "c8a008af5309c40e1ae74d222efa4d7ae48f45ae7cfd7b1f063567647829b233"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/sm_cont.cl",
+      "sha256": "3787e50f380485c3248bbc4d026d972d9db7d52c17198f30b5cbed9ac08a2b72"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/sstac.cl",
+      "sha256": "82d4465adbc022696597912317d1a6bb87f18e6f33def7beae397a54fb601d5d"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/stis_mk1d.cl",
+      "sha256": "9577547081a9bd5155066558035b8f97ad9a46e93b523ff2d015e5a43372e2e2"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vcfitxy.cl",
+      "sha256": "80467d05e5ceea9d906c765735ddd6549fcdcea44b26c971d0bfeef68c6f96cd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vcfitxy_old.cl",
+      "sha256": "a5568d178219d5374f584fdb9e5f8d9067ad61d3a7cad53b3d5091eb18af0c34"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vgauss.cl",
+      "sha256": "84632fd42c5b4bc43a16fe26f394122e458d28d5beed167f4e37ff53e82ee1fd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vgwadd.cl",
+      "sha256": "808fffbd770406b5cae008b1d62da972e92afcf73158d3870ecd0203e5195daf"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vgwmake.cl",
+      "sha256": "b3186ef6562594e8a801aadfe76521464859adb1b80a2730c4daff9fdc352595"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vgwphoto.cl",
+      "sha256": "a63c0873c0913af59e5387b8be6bfa3ba70895d734659a70c1a7bb9daa74c409"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vgwpos.cl",
+      "sha256": "6ad67007babedece789ac726f3ad2dbc0c78f76d2eadd2feef9489ec4e915ce6"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vsm_cont.cl",
+      "sha256": "f8b590d30ddf5e9d47f2f51ca8bf2d99b6d5056bee666169b8c2abd52a32b094"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vtxtgauss.cl",
+      "sha256": "9ca36e4f199574f293053f18c150117b5f77f1eec71c2d0239facf80450260ec"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/vtxtsstac.cl",
+      "sha256": "84632fd42c5b4bc43a16fe26f394122e458d28d5beed167f4e37ff53e82ee1fd"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/wacosm1.cl",
+      "sha256": "b62aea967a2a9dda06341ee27ca69b6c24bf340d49d1aef1247a8c271c614bea"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/wacosm11.cl",
+      "sha256": "8cf426c3ee346d33c9d77b6e1d8a1427ad93a153e1a82cfab2a868a552b7a94a"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/wacosm3.cl",
+      "sha256": "9b336156c4ca32ab900581bf75cf7b31cdda4622328577288196281b9cc79624"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/xysstac.cl",
+      "sha256": "c525cdd56d6c8ec31f43f6cf0ef855ad469a48092ebfa61f0e66daa84ee61c0d"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/display.py",
+      "sha256": "b6841fe71213ea7f4d2256dea0ab13db88f76a179dac006a977888e320b993ae"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/gaoes_comp.py",
+      "sha256": "98e82d98835510968d6d940308c526ca79e76eca454847ba4870c558335a5960"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/gaoes_flat.py",
+      "sha256": "9833c0a05aa30be5201f0c286b90b21e7022428b540543e0820879b682651357"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/gaoes_mk1d.py",
+      "sha256": "fa1d6aacecbb8a5196d51be874d258377ac70e0717384f6f0f673eb694fca842"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/gaoes_mkblaze.py",
+      "sha256": "8038550d81d4ebf21d91bf5c286b692dfead04be5ed188c3fff9e164d97bd528"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/gaoes_mkmask.py",
+      "sha256": "26f89d92f0ea0780a06107967090f97cef59973ae7acd940717d49c075512d6a"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/gaoes_overscan.py",
+      "sha256": "4bb03b0811cee9d545b53016b302cd56b891ca0d89b20aad57d924572a288265"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/grql.py",
+      "sha256": "f3ddb71daf47463632bd62a95e17a50f8075b7350dfd5a536a1320608d7a7518"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/grql_batch.py",
+      "sha256": "2085bb6658380e87f9b4c7bfc793b1a21e468ca3752ec0e1b692c59035dd8ee9"
+    },
+    {
+      "archive_path": "IRAF/hds_iraf/pyraf/splot.py",
+      "sha256": "4c0b828af314130c9ded92eef2b8d4993d3985c71c800700e40ac6bb9d2761b3"
+    }
+  ]
+}

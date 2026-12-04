@@ -1,0 +1,5 @@
+# Three ThAr lines: line-center shift distributions
+
+The plot uses the previously measured line centers for the same selected pairs shown in the profile overlays. Each row is one line, columns in the CSV supply raw_shift_ms, residual_2d_rebuilt_ms (cross-validated 2D ROI pressure correction) and residual_theory_rh50_ms (wavelength-dependent theory with 50% assumed relative humidity). All histograms use 25 m/s bins and a logarithmic count axis; zero-count bins have no plotted value. Counts are frame-pair weighted; pairs from the same date share one reference and are not independent. RMS is calculated about zero, not about the mean. The script asserts that all points fall inside the plotted histogram bins and the three methods have the same count for each line.
+
+Input data: line_measurements_humidity50.csv from GAOES_line_overlay_humidity50, with 601, 604 and 604 pairs for the 5905.5707, 5557.0454 and 5205.1522 A lines, respectively. Relative humidity is an assumed room condition, not a measurement. Reproduce with `python3 plot_histogram.py` (Python, numpy, pandas, matplotlib).

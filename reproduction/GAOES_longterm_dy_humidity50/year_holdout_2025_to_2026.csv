@@ -1,0 +1,2 @@
+training,test,temperature_width_days,delay_after_window_days,n_train,n_test,training_slope,training_intercept,test_mean_residual_pixel,test_rms_pixel,test_R2_against_test_mean
+2025,2026,30,30,131,117,-0.04303655739762022,2.185272341291405,-0.21660231538251942,0.24199931327184268,-0.33534620727679054

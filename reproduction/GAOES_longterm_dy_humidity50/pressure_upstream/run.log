@@ -1,0 +1,10 @@
+ reference_frame reference_date  reference_P_hPa  reference_y_pixel  n_calibration_lines  theory_20C_median_pixel_hPa  theory_line_min_pixel_hPa  theory_line_max_pixel_hPa
+GRA00002746.fits     2023/08/01           974.55                0.0                    7                     0.062912                   0.062747                   0.063506
+ aperture   pixel  wave_air_A  dispersion_A_per_pixel  theory_dy_pixel_per_hPa
+       12 3263.60  5301.40655               -0.022749                 0.062912
+       12 3302.45  5300.52285               -0.022805                 0.062747
+       13 3264.77  5254.46216               -0.022544                 0.062946
+       13 3310.14  5253.43881               -0.022609                 0.062753
+       14 3136.08  5211.23044               -0.022169                 0.063506
+       14 3203.91  5209.72424               -0.022265                 0.063214
+       14 3290.34  5207.79616               -0.022388                 0.062846

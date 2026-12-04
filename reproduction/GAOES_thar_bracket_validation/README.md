@@ -1,0 +1,13 @@
+# Retrospective pseudo-stellar ThAr interpolation test
+
+For each observing-date directory with at least three selected, 120 s ThAr exposures, the first and last are the bracketing endpoints and all accepted intermediate exposures are treated as pseudo-stellar targets. MJD-STR and MJD-END from the raw headers supply all exposure midpoints. For every target, features are matched by aperture and laboratory wavelength across that target and the last exposure; both were measured against the same first-exposure line reference. All methods use exactly that common line set, with at least 20 lines (actual range 473–603). The first reference itself is not an independent target. All measurements come from the same nightly extraction and calibration, and have shared errors and an irregular, observer-selected cadence.
+
+For line i, with t=(t_mid-t_first)/(t_last-t_first), v_mid and v_last the measured shifts relative to first, and P_mid and P_last the corresponding theoretical pressure predictions relative to first:
+
+- pressure: median_i(v_mid - P_mid)
+- direct endpoint interpolation: median_i(v_mid - t*v_last)
+- pressure plus endpoint residual: median_i(v_mid - P_mid - t*(v_last-P_last))
+
+Each pressure prediction is line-specific, with the local nominal room setpoint and assumed 50% RH fixed within the date. The median is taken after the line-level operations. Pair RMS is zero-centered; equal-date RMS is the square root of the mean of per-date mean squared residuals. The bootstrap resamples full dates while holding the selected frames and model fixed; it is not prospective, and excludes parameter selection, shared calibration and other systematics. The endpoint interpolation uses the final frame, so it is not usable in real time until that observation exists. As the intermediate exposure approaches an endpoint, residuals are forced toward zero; the central 20–80% sensitivity subset tests but does not eliminate this dependence. Only 13 targets in 12 dates have an endpoint separation of at most 5 h; no operational cadence can be established. Lamp comparisons do not establish accuracy for stellar spectra.
+
+Run `OPENBLAS_NUM_THREADS=1 python3 analyze.py`. Required packages: numpy, pandas, matplotlib. Input directory contains the derived pair table, header-derived midpoints, and only the necessary precomputed line measurements from the 143 dates, not raw FITS or extraction calibrations. These inputs reproduce this analysis, not the full 1D extraction. `theory.py` contains the adopted Filippenko refractivity calculation. `rms_summary.csv`, `paired_date_bootstrap.csv`, the per-target CSV, and PDF/PNG are regenerated.

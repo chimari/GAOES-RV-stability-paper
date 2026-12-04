@@ -1,0 +1,10 @@
+from pathlib import Path
+import pandas as pd,numpy as np,matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+R=Path(__file__).resolve().parent;p=pd.read_csv(R/'pairs_pressure_rate.csv',dtype={'date':str});b=pd.read_csv(R/'pressure_bins_bootstrap.csv');q=p.dropna(subset=['rate_difference_60m_hPa_hr']);plt.rcParams.update({'font.size':9,'axes.labelsize':9,'xtick.labelsize':8,'ytick.labelsize':8,'pdf.fonttype':42})
+f,ax=plt.subplots(1,2,figsize=(10,4.2),layout='constrained');ax[0].scatter(q.rate_difference_60m_hPa_hr,q.residual_ms,s=13,alpha=.35,color='#367ba2',edgecolors='none',rasterized=True);special=q[q.date=='20260206'];ax[0].scatter(special.rate_difference_60m_hPa_hr,special.residual_ms,s=13,alpha=.4,color='#d47827',edgecolors='none',label='2026-02-06 (75 pairs)',rasterized=True);ax[0].legend(frameon=False,fontsize=7,loc='lower right');ax[0].axhline(0,lw=.7,color='.4');ax[0].set(xlabel='Target − reference pressure rate [hPa h$^{-1}$]',ylabel='Theory-corrected residual [m s$^{-1}$]',title=f'(a) ±60 min: {len(q)} pairs / {q.date.nunique()} dates');ax[0].grid(alpha=.2)
+x=np.arange(len(b));labels=['0–<0.5','0.5–<1','1–<2','2–<4','≥4'];ax[1].errorbar(x-.07,b.theory_rms,yerr=[b.theory_rms-b.theory_low,b.theory_high-b.theory_rms],fmt='o-',ms=4,capsize=2,color='#3178a4',label='Theory');ax[1].errorbar(x+.07,b.empirical_groupcv_rms,yerr=[b.empirical_groupcv_rms-b.empirical_low,b.empirical_high-b.empirical_groupcv_rms],fmt='s--',ms=4,capsize=2,color='#c46c2d',label='Empirical (date-grouped CV)');
+for i,row in b.iterrows():ax[1].text(i,4,f"{int(row.pairs)} / {int(row.dates)}",ha='center',fontsize=7)
+ax[1].set_xticks(x,labels);ax[1].set(xlabel='|Target − reference pressure| [hPa]\nNumbers: pairs / dates',ylabel='Zero-centered RMS [m s$^{-1}$]',title='(b) Residual RMS versus pressure difference',ylim=(0,100));ax[1].grid(alpha=.2,axis='y');ax[1].legend(frameon=False,fontsize=7.5,loc='upper left')
+for ext in ['pdf','png']:f.savefig(R/f'pressure_rate_and_residual_summary.{ext}',dpi=220)

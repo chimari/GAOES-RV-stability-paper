@@ -1,0 +1,17 @@
+{
+  "SIMPLE": "T",
+  "BITPIX": "-32",
+  "NAXIS": "2",
+  "NAXIS1": "300",
+  "NAXIS2": "300",
+  "EXTEND": "T",
+  "SRCFILE": "GRA00016491.fits",
+  "X0": "700",
+  "Y0": "1800",
+  "COORDSYS": "0-based numpy",
+  "MJD": "60685.249109",
+  "DATE-OBS": "2025-01-10",
+  "EXPTIME": "120.0",
+  "DATA-TYP": "COMPARISON"
+}
+

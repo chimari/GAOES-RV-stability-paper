@@ -1,0 +1,11 @@
+     period  n_dates  nominal_window_days  lag_days_after_window_end         r  slope_pixel_per_C  intercept_pixel   T_min_C   T_max_C
+  20C early       81                   30                         30 -0.941594          -0.067373         1.900927  2.369444 23.000000
+        19C       27                   30                         30 -0.949913          -0.030725         0.913186  4.581944 15.252273
+        21C       17                   30                         30 -0.904546          -0.061899         2.217630 12.831250 26.035000
+20C 2025-26      248                   30                         30 -0.886595          -0.035001         1.959254 -1.312500 26.320588
+   20C 2025      131                   30                         30 -0.933595          -0.043037         2.162535 -1.312500 26.320588
+   20C 2026      117                   30                         30 -0.858755          -0.046548         1.968575  1.982000 15.763095
+
+2025 -> 2026: bias -0.21860323179852204 RMS 0.2443523126778266 R2 -0.336016739335939
+
+seasonal sensitivity [{'period': '20C 2025', 'n_dates': 131, 'raw_r': np.float64(-0.9335948892944144), 'annual_harmonic_removed_r': np.float64(0.2046904087099596), 'temperature_remaining_std_fraction': np.float64(0.21698302817879445)}, {'period': '20C 2026', 'n_dates': 117, 'raw_r': np.float64(-0.8587554536873788), 'annual_harmonic_removed_r': np.float64(-0.18929230098855943), 'temperature_remaining_std_fraction': np.float64(0.22087551951033954)}]
