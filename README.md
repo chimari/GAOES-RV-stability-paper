@@ -2,6 +2,10 @@
 
 This repository provides ThAr calibration measurements, weather-pressure data and analysis code associated with the GAOES-RV wavelength-stability study. The study period is 2023-08-01 to 2026-07-31; the final 2D tracking excludes three problematic frames, and the main comparison sample uses 120-second ThAr exposures.
 
+## Manuscript data and figures
+
+The [reprocessed 604-pair sample and supplementary data](reproduction/pasj_1d/) are the reference for the PASJ manuscript. This directory includes the revised 1D extraction diagnostics, both JMA station comparisons, and scripts for redrawing the updated 1D figures. The manuscript calibration figures are in [`figures/`](figures/). Earlier trial data remain in the figure-specific reproduction directories.
+
 ## Contents
 
 - `source/` — archived 2D and 1D measurement pipelines and IRAF helper scripts. See its README for provenance, verification hashes and limitations.
@@ -17,7 +21,7 @@ No stellar spectra, stellar line measurements, target names or celestial-exposur
 
 ## Reproducibility and limitations
 
-The plotting sets reproduce results from saved derived measurements; they do not by themselves reproduce the primary extraction from raw FITS. Raw calibration frames are accessible through the SMOKA archive. Primary extraction also requires the appropriate IRAF/PyRAF installation, reference calibration files, task parameters and daily input files; these are not all bundled here. Some historical source-side README files retain earlier sample counts, while the current plotting sets use the final 120-second selection. The 2D execution-time source hash was not recorded and cannot be independently verified. See `source/README_JA.md` for details.
+The plotting sets reproduce results from saved derived measurements; they do not by themselves reproduce the primary extraction from raw FITS. Raw calibration frames are accessible through the SMOKA archive. Primary extraction also requires the appropriate IRAF/PyRAF installation, reference calibration files, task parameters and daily input files; these are not all bundled here. Some archival plotting sets and source-side README files retain earlier sample counts. The current 120-second sample and plotter entry point are listed above. The 2D execution-time source hash was not recorded and cannot be independently verified. See `source/README_JA.md` for details.
 
 The pressure correction is a wavelength-axis correction for a topocentric, air-wavelength spectrum; it is not a barycentric correction, a telluric correction or a validation of stellar radial-velocity accuracy. The theoretical method assumes a nominal room temperature and relative humidity; these are not continuous measurements of conditions in the spectrograph. Check the script's documentation and applicability before use.
 
